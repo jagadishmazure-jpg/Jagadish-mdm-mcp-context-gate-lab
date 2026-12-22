@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcpgate"
+version = "0.1.0"
+description = "Governed agent access to master data: deny-by-default policy, purpose binding, masking, confirmation, hash-chained audit (offline, stdlib only)."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[tool.setuptools]
+packages = ["mcpgate"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
